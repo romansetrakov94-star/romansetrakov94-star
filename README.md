@@ -1,4 +1,4 @@
-## Hi there 👋
+## «Привет! Я Роман Сетраков» 👋
 
 <!--
 **romansetrakov94-star/romansetrakov94-star** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
